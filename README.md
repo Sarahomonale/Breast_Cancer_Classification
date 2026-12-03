@@ -39,3 +39,36 @@ Beginner ML exercise: use cell measurements to predict whether a sample is **mal
 **Confusion matrix `[[TN, FP], [FN, TP]]`:**
 
 Decision Tree:
+[[86 4]
+[ 9 44]]
+
+Random Forest:
+[[88 2]
+[ 5 48]]
+
+**Winner on this split:** Random Forest — higher accuracy *and* higher recall. It missed 5 cancers vs the tree's 9, with only 2 false alarms vs 4.
+
+This does **not** mean it would generalize to clinical use.
+
+## Feature Importance (Random Forest)
+
+1. `mean_area` — 0.233
+2. `mean_concavity` — 0.211
+3. `mean_perimeter` — 0.207
+4. `mean_radius` — 0.200
+5. `mean_smoothness` — 0.075
+6. `mean_texture` — 0.073
+
+Importance ≠ causation. It just means the variable was most useful for splitting.
+
+## Why recall matters here
+
+- **False Negative** = model says benign (0) but truth is malignant (1) — a missed cancer.
+- **False Positive** = model says malignant (1) but truth is benign (0) — unnecessary worry / tests.
+
+In screening you want high recall to catch cancers, but also decent precision to avoid too many false alarms.
+
+
+
+
+
