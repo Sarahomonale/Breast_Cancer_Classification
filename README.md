@@ -2,7 +2,6 @@
 Breast-cancer classification exercise: Decision Tree vs Random Forest on the Wisconsin Diagnostic dataset (scikit-learn)— not for clinical use.
 # Breast Cancer Classification — Decision Tree vs Random Forest
 
-Beginner ML exercise: use cell measurements to predict whether a sample is **malignant (1)** or **benign (0)**.
 
 >  For learning only. This is the public Wisconsin Diagnostic Breast Cancer teaching dataset bundled with `scikit-learn`. **Not for diagnosis or clinical decisions.**
 
